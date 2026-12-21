@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://andrealacerenza1-ui.github.io/the-lantern-wiki/sitemap.xml
